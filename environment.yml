@@ -1,0 +1,26 @@
+name: spatial-bc-ai
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - pip
+  - scanpy
+  - squidpy
+  - anndata
+  - leidenalg
+  - python-igraph
+  - umap-learn
+  - pandas
+  - numpy
+  - scipy
+  - scikit-learn
+  - h5py
+  - joblib
+  - matplotlib
+  - seaborn
+  - pillow
+  - scikit-image
+  - jupyterlab
+  - ipykernel

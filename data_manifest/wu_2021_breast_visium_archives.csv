@@ -1,0 +1,4 @@
+archive,description,url,md5,size_mb
+filtered_count_matrices.tar.gz,Spaceranger filtered count matrices for six primary breast cancers,https://zenodo.org/records/4739739/files/filtered_count_matrices.tar.gz?download=1,ea1220f0606c4d4e9307468fb2d5427a,155.7
+spatial.tar.gz,Spaceranger spatial directories with H&E images and spot coordinates,https://zenodo.org/records/4739739/files/spatial.tar.gz?download=1,29b02ae433d459d19dc52b75a529e8e9,54.3
+metadata.tar.gz,Clinical subtype and spot pathology metadata,https://zenodo.org/records/4739739/files/metadata.tar.gz?download=1,1d0b34ead70635c094ac74ac58a88d68,0.2

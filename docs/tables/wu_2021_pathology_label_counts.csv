@@ -1,0 +1,17 @@
+pathology_label,n_spots
+Invasive cancer + stroma + lymphocytes,8119
+Invasive cancer + stroma,2082
+Stroma,2075
+Invasive cancer + lymphocytes,678
+Necrosis,568
+Invasive cancer,418
+Lymphocytes,351
+DCIS,285
+Normal glands + lymphocytes,278
+Normal + stroma + lymphocytes,240
+Stroma + adipose tissue,114
+Adipose tissue,91
+TLS,10
+Cancer trapped in lymphocyte aggregation,9
+Normal duct,3
+Invasive cancer + adipose tissue + lymphocytes,3
